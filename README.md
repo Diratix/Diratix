@@ -1,73 +1,76 @@
-<h1 align="center">Cześć! Jestem Daniel 👋</h1>
-<h3 align="center">Student Informatyki z Buska-Zdroju, Polska 🇵🇱</h3>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Diratix&color=blueviolet&style=flat-square&label=Odwiedziny+profilu" alt="Licznik odwiedzin" />
-</p>
-
----
-
-### 👨‍💻 O mnie
-
-- 🎓 **Edukacja:** Student Informatyki
-- 📍 **Lokalizacja:** Rzeszów, Polska
-- 🎮 **Zainteresowania:** Cyberbezpieczeństwo, GameDev oraz Backend Development
-- 🔒 **TryHackMe:** Rozwijam swoje umiejętności z zakresu bezpieczeństwa IT
-
----
-
-### 🛠️ Technologie i Narzędzia
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" title="JavaScript" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java" title="Java" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React" title="React" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="Next.js" title="Next.js" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5" title="HTML5" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3" title="CSS3" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" title="Python" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="C#" title="C#" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg" height="40" alt="Unreal Engine" title="Unreal Engine" />
-</p>
-
----
-
-### 📊 Statystyki GitHub
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Diratix&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=false" height="165" alt="Statystyki Diratix" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Diratix&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=false" height="165" alt="Języki Diratix" />
+  <h1>Cześć! Jestem Daniel 👋 / Hi, I'm Daniel 👋</h1>
+  <p>
+    <strong>Backend Developer &amp; Network Enthusiast</strong><br />
+    Student Informatyki na Politechnice Rzeszowskiej · Pracuję w DBSinternet.pl<br />
+    <em>Computer Science Student at Rzeszów University of Technology · Working at DBSinternet.pl</em>
+  </p>
 </div>
 
 ---
 
-### 📬 Znajdziesz mnie tutaj
+### 🇵🇱 O mnie
+
+- 🎓 **Edukacja:** Student Informatyki na **Politechnice Rzeszowskiej**
+- 💼 **Praca:** **DBSinternet.pl** (rozwój wewnętrznego oprogramowania)
+- 📍 **Lokalizacja:** Rzeszów / Busko-Zdrój, Polska
+- 🎯 **Główne zainteresowania:** Sieci komputerowe, Backend Development oraz programowanie systemowe
+- 🛠️ **Obecny focus:** Budowanie wydajnych systemów backendowych, narzędzi sieciowych i aplikacji w `Node.js`, `C++`, `C#` oraz `Rust`
+
+### 🇬🇧 About Me
+
+- 🎓 **Education:** Computer Science student at **Rzeszów University of Technology (PRz)**
+- 💼 **Work:** **DBSinternet.pl** (internal software development)
+- 📍 **Location:** Rzeszów / Busko-Zdrój, Poland
+- 🎯 **Main Interests:** Computer Networks, Backend Development &amp; Systems Programming
+- 🛠️ **Current Focus:** Building reliable backend services, networking tools, and applications using `Node.js`, `C++`, `C#`, and `Rust`
+
+---
+
+### 🛠️ Technologie i Narzędzia / Tech Stack
+
+**Backend & Languages**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Networking & Infrastructure**  
+![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Web & Tools**  
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+
+---
+
+### 🚀 Wybrane projekty / Featured Projects
+
+| Projekt / Project | Opis (PL) | Description (EN) | Tech |
+| :--- | :--- | :--- | :--- |
+| **MCAdmin** | Narzędzie do zarządzania i administracji serwerami Minecraft. | Management and administration tool for Minecraft servers. | `Node.js` / `Backend` |
+| **MeteoCore** | Silnik do predykcji pogody napisany w C++. | Weather prediction engine written in C++. | `C++` |
+| **2D Snake (OpenGL)** | Klasyczny Snake napisany od zera do nauki grafiki komputerowej. | Classic Snake built from scratch to learn graphics programming. | `C++` `OpenGL` `GLFW` |
+
+---
+
+### 📬 Kontakt / Connect
 
 <p align="left">
   <a href="https://www.linkedin.com/in/daniel-pawelec-992408266/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:daniel2005pawelec@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://tryhackme.com/p/Diratix" target="_blank">
     <img src="https://img.shields.io/badge/TryHackMe-88CC14?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
   </a>
-  <a href="https://www.youtube.com/@Diratix" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
   <a href="https://www.instagram.com/diratix_/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://discord.com/users/Diratix" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-</p>
-
----
-
-### 🐍 Aktywność w serwisie GitHub
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/diratix/diratix/output/snake.svg" alt="Snake animation" width="100%" />
-</div>
+    <img src="
